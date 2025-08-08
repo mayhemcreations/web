@@ -1,0 +1,186 @@
+@font-face {
+  font-family: 'ABEL';
+  font-style: normal;
+  font-weight: 400;
+  src: url(res/fonts/Abel/Abel-Regular.ttf) format('truetype');
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'ABEL';
+    color: white;
+}
+
+body{
+    background: #00F2EA;
+    background: linear-gradient(90deg, rgba(0, 242, 234, 1) 0%, rgba(0, 0, 0, 1) 35%, rgba(0, 0, 0, 1) 65%, rgba(255, 0, 80, 1) 100%);
+}
+
+.main{
+    background: rgba(0, 0, 0, 0.438);
+    backdrop-filter: blur(10px);
+    margin: auto;
+    width: 100%;
+
+    max-width: 1200px;
+    position: relative;
+    height: 100vh;
+    overflow-y: hidden;
+}
+
+.head{
+    /* background-color: rgba(0, 0, 0, 0.493); */
+    width: 100%;
+    padding: 20px 0;
+}
+
+.content{
+   height: calc(100vh - 230px);
+}
+
+.logo{
+    
+}
+
+.logo img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: auto;
+    display: block;
+    border: 2px solid white;
+    animation: jiggle 20s ease-in-out infinite;
+
+}
+
+.logo img:hover{
+   animation: heartbeat 0.8s ease-in-out infinite;
+}
+
+
+.logo h1{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+
+    text-shadow: 3px 2px 2px rgba(255, 0, 80, 1), 0px -1px 3px rgba(0, 242, 234, 1);
+
+}
+
+.social{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+
+.social a{
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: white;
+    border: 2px solid black;
+    padding: 8px;
+}
+
+.social a img{
+    width: 100%;
+    height: 100%;
+    
+   
+    object-fit: contain;
+}
+
+.shadow_hard{
+box-shadow: -1px 8px 25px 15px rgba(0,0,0,0.77);
+-webkit-box-shadow: -1px 8px 25px 15px rgba(0,0,0,0.77);
+-moz-box-shadow: -1px 8px 25px 15px rgba(0,0,0,0.77);
+}
+
+.shadow{
+        box-shadow: 1px -1px 46px 10px rgba(0,0,0,0.77);
+    -webkit-box-shadow: 1px -1px 46px 10px rgba(0,0,0,0.77);
+    -moz-box-shadow: 1px -1px 46px 10px rgba(0,0,0,0.77);
+}
+@keyframes jiggle {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  10% {
+    transform: translate(8px, -3px) scale(1.05);
+  }
+  20% {
+    transform: translate(-6px, 7px) scale(0.95);
+  }
+  30% {
+    transform: translate(4px, -8px) scale(1.1);
+  }
+  40% {
+    transform: translate(-9px, 2px) scale(1);
+  }
+  50% {
+    transform: translate(3px, 6px) scale(1.15);
+  }
+  60% {
+    transform: translate(-7px, -4px) scale(0.9);
+  }
+  70% {
+    transform: translate(5px, 9px) scale(1.05);
+  }
+  80% {
+    transform: translate(-2px, -6px) scale(1.2);
+  }
+  90% {
+    transform: translate(7px, 3px) scale(0.95);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes heartbeat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  10% {
+    transform: translate(2px, -1px) scale(1.2); /* Quick expansion */
+  }
+  20% {
+    transform: translate(-1px, 2px) scale(0.85); /* Quick contraction */
+  }
+  30% {
+    transform: translate(1px, -2px) scale(1.15); /* Second pulse */
+  }
+  40% {
+    transform: translate(-2px, 1px) scale(0.9); /* Second contraction */
+  }
+  50% {
+    transform: translate(3px, 0) scale(1.1); /* Slight jiggle */
+  }
+  60% {
+    transform: translate(-1px, 3px) scale(0.95);
+  }
+  70% {
+    transform: translate(2px, -2px) scale(1.05);
+  }
+  80% {
+    transform: translate(-3px, 1px) scale(0.9);
+  }
+  90% {
+    transform: translate(1px, -1px) scale(1.1);
+  }
+  100% {
+    transform: translate(0, 0) scale(1); /* Return to original */
+  }
+}
+
+
+
+@media (max-width: 700px) {
+  .main{
+    min-height: 1000px;
+  }
+
+}
