@@ -26,18 +26,22 @@ body{
 
     max-width: 1200px;
     position: relative;
-    height: 100vh;
-    overflow-y: hidden;
+    min-height: 100vh;
+    height: fit-content;
 }
 
 .head{
-    /* background-color: rgba(0, 0, 0, 0.493); */
+    background-color: rgba(0, 0, 0, 0.493);
     width: 100%;
     padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 2;
 }
 
 .content{
    height: calc(100vh - 230px);
+   height: fit-content;
 }
 
 .logo{
@@ -179,8 +183,6 @@ box-shadow: -1px 8px 25px 15px rgba(0,0,0,0.77);
 
 
 @media (max-width: 700px) {
-  .main{
-    min-height: 1000px;
-  }
+    
 
 }

@@ -7,5 +7,6 @@
         el: ".swiper-pagination",
     },
     loop: true,
-    slidesPerView: 'auto'
+    slidesPerView: 'auto',
+    autoHeight: true,
 });

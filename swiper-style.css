@@ -4,7 +4,8 @@
 }
 
 .swiper-slide{
-
+ height: fit-content;
+ min-height: fit-content;
 }
 
 .swiper-button-next{
@@ -25,7 +26,8 @@
 }
 
 .content-item{
-  height: 100%;
+  height: fit-content;
+  min-height: fit-content;
   display: flex;
   gap: 20px;
   padding: 20px;
@@ -84,6 +86,11 @@
   font-size: 20px;
 }
 
+.content-item .col-info span{
+  font-size: 16px;
+  color: rgba(255, 0, 80, 1); 
+}
+
 
 .content-item .col-info a{
   font-size: 24px;
@@ -104,7 +111,9 @@
 
   .content-item .col-image{
     width: 300px;
-    height: 420px;
+    min-width: 300px;
+    height: 350px;
+    min-height: 350px;
     margin: auto;
 
   }
